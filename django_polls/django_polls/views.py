@@ -3,14 +3,13 @@ from django.db.models import F
 from django.http import HttpResponse, HttpResponseRedirect
 from django.urls import reverse
 from django.template import loader
-from .models import Question
 from .models import Choice, Question
 from django.views import generic
 from django.utils import timezone
 
 
 class IndexView(generic.ListView):
-    template_name = "polls/index.html"
+    template_name = "django_polls/index.html"
     context_object_name = "latest_question_list"
 
     def get_queryset(self):
@@ -38,7 +37,7 @@ class ResultsView(generic.DetailView):
 
 def index(request):
     latest_question_list = Question.objects.order_by("-pub_date")[:5]
-    template = loader.get_template("polls/index.html")
+    template = loader.get_template("django_polls/index.html")
     context = {"latest_question_list": latest_question_list}
     return HttpResponse(template.render(context, request))
 
