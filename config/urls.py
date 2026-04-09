@@ -20,12 +20,11 @@ from django.urls import include, path
 from django.shortcuts import redirect
 from django.conf import settings
 
-if not settings.TESTING:
-    from debug_toolbar.toolbar import debug_toolbar_urls
-    urlpatterns = [
-        path('admin/', admin.site.urls),
-        path("polls/", include("django_polls.django_polls.urls")),
-        path("", lambda request: redirect("polls/"))
-        # ex: /polls/
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path("polls/", include("django_polls.polls.urls")),
+    path("", lambda request: redirect("polls/"))
+]
 
-    ] + debug_toolbar_urls()
+if not settings.TESTING:
+    urlpatterns += debug_toolbar_urls()
