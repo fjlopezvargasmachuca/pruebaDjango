@@ -23,12 +23,12 @@ class IndexView(generic.ListView):
 
 class DetailView(generic.DetailView):
     model = Question
-    template_name = "polls/detail.html"
+    template_name = "django_polls/polls/detail.html"
 
 
 class ResultsView(generic.DetailView):
     model = Question
-    template_name = "polls/results.html"
+    template_name = "django_polls/polls/results.html"
     def get_queryset(self):
         """
         Excludes any questions that aren't published yet.
@@ -57,7 +57,7 @@ def vote(request, question_id):
         # Redisplay the question voting form.
         return render(
             request,
-            "polls/detail.html",
+            "django_polls/polls/detail.html",
             {
                 "question": question,
                 "error_message": "You didn't select a choice.",
