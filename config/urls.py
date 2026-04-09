@@ -24,7 +24,7 @@ if not settings.TESTING:
     from debug_toolbar.toolbar import debug_toolbar_urls
     urlpatterns = [
         path('admin/', admin.site.urls),
-        path("polls/", include("polls.urls")),
+        path("polls/", include("django_polls.django_polls.urls")),
         path("", lambda request: redirect("polls/"))
         # ex: /polls/
 
