@@ -1,6 +1,6 @@
 li a {
-    color: green;
+    color: rgb(255, 255, 255);
 }
 body {
-    background: white url("images/background.png") no-repeat;
+    background: white url("images/background.png") repeat;
 }
