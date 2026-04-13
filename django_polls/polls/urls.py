@@ -1,16 +1,11 @@
-from django.urls import includes, path
+from django.urls import path
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 from . import views
-from django.shortcuts import redirect
-from django.conf import settings
-from django.contrib import admin
+
 
 app_name = "polls" 
 
 urlpatterns = [
-     path('admin/', admin.site.urls),
-    path("polls/", include("django_polls.polls.urls")),
-    path("", lambda request: redirect("polls/")),
     path("", views.IndexView.as_view(), name="index"),
     path("<int:pk>/", views.DetailView.as_view(), name="detail"),
     path("<int:pk>/results/", views.ResultsView.as_view(), name="results"),
