@@ -1,0 +1,25 @@
+def __str__ -> que es y para que sirve **
+**DIFERENCIA ENTRE __repr__() y __str__
+
+class Question(models.Model):
+    question_text = models.CharField(max_length=200)
+    pub_date = models.DateTimeField("date published")
+    
+    def __str__(self):
+        return self.question_text
+    
+    @admin.display( <--- como se hace un decorator y el decorator que pueda hacer login y lo que haga en el terminal lo pase a un txt
+        boolean=True,
+        ordering="pub_date",
+        description="Published recently?",
+    )
+    
+//    crear filtro ver el usuario que rellenan las preguntas (ver que usuario responde a las preguntas)
+
+hacer prueba con __str__ y __repr__:
+        Se ha usado en Choice y en el terminal la prueba.
+        
+
+guardar lo que aparece en el terminal
+
+crear un usuario con fotografia utilizando el usuario de la liberia django.

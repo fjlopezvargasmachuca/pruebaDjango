@@ -1,0 +1,52 @@
+Llamando a dispatch
+Args: (<WSGIRequest: GET '/'>,), Kwargs: {}
+Resultado: <TemplateResponse status_code=200, "text/html; charset=utf-8">
+
+Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:08:11.271982] Llamando a dispatch
+Args: (<WSGIRequest: GET '/'>,), Kwargs: {}
+[2026-04-21 13:08:11.274632] Resultado: <TemplateResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:08:15.877490] Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+[2026-04-21 13:08:15.885935] Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:10:20] Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+[2026-04-21 13:10:20] Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:10:23] Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+[2026-04-21 13:10:23] Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:10:26] Llamando a wrapper
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+[2026-04-21 13:10:26] Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:10:28] Llamando a dispatch
+Args: (<WSGIRequest: GET '/'>,), Kwargs: {}
+[2026-04-21 13:10:28] Resultado: <TemplateResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:11:57] Llamando a vote
+Args: (<WSGIRequest: POST '/1/vote/'>,), Kwargs: {'question_id': 1}
+[2026-04-21 13:11:57] Resultado: <HttpResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:12:02] Llamando a dispatch
+Args: (<WSGIRequest: GET '/'>,), Kwargs: {}
+[2026-04-21 13:12:02] Resultado: <TemplateResponse status_code=200, "text/html; charset=utf-8">
+
+[2026-04-21 13:31:54] Llamando a dispatch
+Args: (<WSGIRequest: GET '/'>,), Kwargs: {}
+[2026-04-21 13:31:54] Resultado: <TemplateResponse status_code=200, "text/html; charset=utf-8">
+
